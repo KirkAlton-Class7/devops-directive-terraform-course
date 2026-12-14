@@ -1,0 +1,24 @@
+revision: 9949d314f3d3a2be54fae19d75546e912eb8a076
+total: 57
+root_landmarks:
+  - README.md
+file_groups:
+  - extension: .tf
+    count: 28
+    kind: Terraform
+  - extension: .md
+    count: 19
+    kind: Markdown
+  - extension: .yml
+    count: 1
+    kind: YAML
+  - extension: .png
+    count: 1
+    kind: PNG
+  - extension: .sh
+    count: 1
+    kind: shell
+  - extension: .go
+    count: 1
+    kind: Go
+reproduce: git ls-tree -r --name-only <revision>
